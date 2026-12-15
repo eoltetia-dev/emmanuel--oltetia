@@ -497,3 +497,11 @@ a {
     line-height: 1.7;
 }
 .secondary-btn
+.contact-buttons .btn.secondary-btn {
+    background-color: #101d35 !important;
+    color: #ffffff !important;
+    border: 2px solid #101d35;
+    display: inline-block;
+    visibility: visible;
+    opacity: 1;
+}
