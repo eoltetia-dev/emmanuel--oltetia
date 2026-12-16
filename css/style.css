@@ -505,3 +505,23 @@ a {
     visibility: visible;
     opacity: 1;
 }
+
+/* Footer social links */
+.footer-links {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    margin: 18px 0;
+}
+
+.footer-links a {
+    color: #7fa5ff;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.footer-links a:hover {
+    color: white;
+    text-decoration: underline;
+}
