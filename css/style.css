@@ -496,14 +496,38 @@ a {
     color: #dbe4f0;
     line-height: 1.7;
 }
-.secondary-btn
-.contact-buttons .btn.secondary-btn {
-    background-color: #101d35 !important;
-    color: #ffffff !important;
+.secondary-btn {
+    background: #101d35;
+    color: #ffffff;
     border: 2px solid #101d35;
+    padding: 12px 25px;
+    border-radius: 6px;
+    text-decoration: none;
     display: inline-block;
-    visibility: visible;
-    opacity: 1;
+}
+
+.secondary-btn:hover {
+    background: #315efb;
+    border-color: #315efb;
+}
+
+/* Footer styling */
+.footer {
+    background: #101d35;
+    color: #dbe4f0;
+    text-align: center;
+    padding: 30px 8%;
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+.footer p {
+    margin: 5px 0;
+}
+
+.footer p:first-child {
+    font-weight: bold;
+    color: white;
 }
 
 /* Footer social links */
@@ -525,3 +549,31 @@ a {
     color: white;
     text-decoration: underline;
 }
+
+/* Back to Top button */
+.back-to-top {
+    position: fixed;
+    bottom: 25px;
+    right: 25px;
+    width: 45px;
+    height: 45px;
+    background: #315efb;
+    color: white;
+    border: none;
+    border-radius: 50%;
+    font-size: 25px;
+    font-weight: bold;
+    cursor: pointer;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+    z-index: 1000;
+    transition: 0.3s;
+}
+
+.back-to-top:hover {
+    background: #101d35;
+    transform: translateY(-4px);
+}
+display: flex;
+align-items: center;
+justify-content: center;
+text-decoration: none;
