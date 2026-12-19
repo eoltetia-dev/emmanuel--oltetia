@@ -1,0 +1,5 @@
+
+User-agent: *
+Allow: /
+
+Sitemap: https://eoltetia-dev.github.io/emmanuel--oltetia/sitemap.xml
